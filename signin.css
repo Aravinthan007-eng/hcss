@@ -1,0 +1,84 @@
+/* Page background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Diagonal Gradient Background */
+.page {
+  height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #5a3f99 0%,
+    #6b4ba8 50%,
+    #8b3a62 100%
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Sign-in card */
+.signin-box {
+  width: 340px;
+  background: #f2f0f4;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+.signin-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.signin-box label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Inputs */
+.signin-box input {
+  width: 100%;
+  padding: 9px;
+  margin-top: 5px;
+  border-radius: 20px;
+  border: 1px solid #aaa;
+  outline: none;
+}
+
+/* Button */
+.signin-box button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  background: #e60023;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.signin-box button:hover {
+  background: #c4001d;
+}
+
+/* Link */
+.signin-box .link {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.signin-box a {
+  color: #4a4aff;
+  text-decoration: none;
+}
+
+.signin-box a:hover {
+  text-decoration: underline;
+}
